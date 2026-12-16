@@ -7,7 +7,7 @@ I also run [kwp3.com](https://kwp3.com), where I set up reliable systems and res
 
 - **[Junction](https://github.com/kwp3/junction)**: a free Windows app for WSL2 developers. One-click folder shortcuts that open in Explorer, a WSL2 terminal, or VS Code. [Download v1.0.0](https://github.com/kwp3/junction/releases/latest)
 - **[Scriptorium](https://github.com/kwp3/scriptorium)**: a starter template for LLM-maintained Obsidian wikis. Compile knowledge once, keep it current.
-- **[Circle of Fifths](https://github.com/kwp3/circle-of-fifths-app)**: an interactive circle of fifths for musicians. <!-- check this one-line description -->
+- **[Circle of Fifths](https://github.com/kwp3/circle-of-fifths-app)**: an interactive circle of fifths for musicians.
 
 #### 🔭 Currently
 
