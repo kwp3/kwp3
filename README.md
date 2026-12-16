@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Ken Pfeifer 👋
 
-<!--
-**kwp3/kwp3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer building developer tools and practical AI, mostly in TypeScript, Python and Rust.
+I also run [kwp3.com](https://kwp3.com), where I set up reliable systems and responsible AI for small businesses.
 
-Here are some ideas to get you started:
+#### 🚀 Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Junction](https://github.com/kwp3/junction)**: a free Windows app for WSL2 developers. One-click folder shortcuts that open in Explorer, a WSL2 terminal, or VS Code. [Download v1.0.0](https://github.com/kwp3/junction/releases/latest)
+- **[Scriptorium](https://github.com/kwp3/scriptorium)**: a starter template for LLM-maintained Obsidian wikis. Compile knowledge once, keep it current.
+- **[Circle of Fifths](https://github.com/kwp3/circle-of-fifths-app)**: an interactive circle of fifths for musicians. <!-- check this one-line description -->
+
+#### 🔭 Currently
+
+- Building with a small team of AI coding agents (plan → build → adversarial review)
+- Exploring tools for music, games and AI workflows
+
+#### 📫 Find me
+
+- Website: [kwp3.com](https://kwp3.com)
+- Email: [ken@kwp3.com](mailto:ken@kwp3.com)
+<!-- Optional: add LinkedIn / X / Bluesky here -->
