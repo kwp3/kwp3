@@ -1,4 +1,4 @@
-### Hi, I'm Ken Pfeifer 👋
+### Hi, I'm Ken 👋
 
 I'm a software engineer building developer tools and practical AI, mostly in TypeScript, Python and Rust.
 I also run [kwp3.com](https://kwp3.com), where I set up reliable systems and responsible AI for small businesses.
